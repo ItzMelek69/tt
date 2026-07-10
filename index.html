@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice 2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <center>
+    <h3>Step 1 : Your Details</h3>
+    <fieldset>
+        <label for="name">Name</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="text" id="name" name="name" placeholder="First and last name"><br><br>
+        <label for="email">Email:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="email" id="email" name="email" placeholder="exemple@domain.com"><br><br>
+        <label for="phone">Phone:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="phone" id="phone" name="phone" placeholder="Eg. +447500000000"><br><br>
+    </fieldset>
+    <h3>Step 2 : Delivery address</h3>
+    <fieldset>
+        <label for="address">Address</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <textarea rows="4" cols="50"></textarea>
+    </fieldset>
+    <fieldset>
+        <label for="post">Post Code</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="text" id="post" name="post">
+    </fieldset>
+    <fieldset>
+        <label for="country">Country</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="text" id="country" name="country">
+    </fieldset>
+    <h3>Step 3 : Card details</h3>
+    <fieldset>
+        <label for="card">Card type</label><br>
+        <input type="radio" name="card" value="visa"><img src="visa.png" alt="visa" style="width:20px;height:20px;"> Visa
+        <input type="radio" name="card" value="amex"><img src="am.png" alt="visa" style="width:30px;height:20px;"> AmEx
+        <input type="radio" name="card" value="master"><img src="master.png" alt="visa" style="width:30px;height:20px;"> Mastercard        
+    </fieldset>
+    <fieldset>
+        <label for="number">Card Number</label>&nbsp;
+        <input type="text" id="number" name="number">
+    </fieldset>
+    <fieldset>
+        <label for="sfc">Security code</label>&nbsp;
+        <input type="text" id="sfc" name="sfc">
+    </fieldset>
+    <fieldset>
+        <label for="nfc">Name on card</label>&nbsp;
+        <input type="text" id="nfc" name="nfc" placeholder="Exact name as on the card">
+    </fieldset><br>
+    <center><button style="width: 150px; height: 40px;" class="button">BUY IT!</button>
+    </center>
+</body>
+</html>
